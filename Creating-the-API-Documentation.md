@@ -46,7 +46,7 @@ Now, let's configure the title, description, and some data about our API:
 
 ***
 Note that by setting those annotations on your controller, you're setting that controller's url as the api doc URL. For example, if your controller is under /my/test then the generated api documentation will be shown in /my/test. <br/><br/>
-<b>You need an index action on your controller for this to work.</b><br/>
+<b>You need an indexAction on your controller for this to work.</b><br/>
 ***
 **Lets describe this parameters a little bit:**<br/><br/>
 **title**: This is the name you want to give to your api.<br/>
