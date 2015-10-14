@@ -8,7 +8,7 @@ When finished, run:
 
 `app/console assets:install` or `app/console assets:install --symlink` if you prefer.
 
-Now the last step! Add this like to your AppKernel.php:
+Now the last step! Add this line to your AppKernel.php:
 
 `new BOS\ApiBundle\BOSApiBundle()`
 
